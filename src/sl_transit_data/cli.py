@@ -1,20 +1,23 @@
 import json
+from pathlib import Path
 
 import typer
 
+from .build import build_current_routes
 from .sources.ntc import SOURCE_PAGES, discover_ntc_links
 
-app = typer.Typer(help="Sri Lanka public transport data tools")
+app = typer.Typer(help="Sri Lanka public transport data tools", no_args_is_help=True)
 
 
 @app.command()
 def discover(
     json_output: bool = typer.Option(False, "--json", help="Output JSON"),
+    all_links: bool = typer.Option(False, "--all", help="Include general NTC navigation links"),
 ) -> None:
     """Discover current public transit resources linked by the NTC."""
     try:
-        links = discover_ntc_links()
-    except Exception as exc:  # CLI boundary: show actionable network/server errors
+        links = discover_ntc_links(include_navigation=all_links)
+    except Exception as exc:  # CLI boundary
         typer.echo(f"Source discovery failed: {exc}", err=True)
         raise typer.Exit(code=1) from exc
 
@@ -26,9 +29,52 @@ def discover(
     for name, url in SOURCE_PAGES.items():
         typer.echo(f"  {name:15} {url}")
 
-    typer.echo(f"\nDiscovered {len(links)} linked resources")
+    typer.echo(f"\nDiscovered {len(links)} actionable resources")
     for item in links:
-        typer.echo(f"  [{item.kind:9}] {item.label[:60]:60} {item.url}")
+        effective = f" effective={item.effective_from}" if item.effective_from else ""
+        typer.echo(f"  [{item.kind:11}] {item.label[:54]:54} {item.url}{effective}")
+
+
+@app.command("build-routes")
+def build_routes(
+    output: Path = typer.Option(Path("data/current"), "--output", "-o", help="Output directory"),
+) -> None:
+    """Build current inter-provincial route CSV/JSON from the NTC full-fare PDF."""
+    try:
+        records, source_url, csv_path, json_path = build_current_routes(output)
+    except Exception as exc:  # CLI boundary
+        typer.echo(f"Route build failed: {exc}", err=True)
+        raise typer.Exit(code=1) from exc
+
+    typer.echo(f"Source: {source_url}")
+    typer.echo(f"Extracted {len(records)} unique inter-provincial routes")
+    typer.echo(f"CSV:  {csv_path}")
+    typer.echo(f"JSON: {json_path}")
+
+
+@app.command()
+def stats(
+    input_path: Path = typer.Option(Path("data/current/routes.json"), "--input", "-i"),
+) -> None:
+    """Show simple statistics for a generated route dataset."""
+    try:
+        rows = json.loads(input_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        typer.echo(f"Could not read {input_path}: {exc}", err=True)
+        raise typer.Exit(code=1) from exc
+
+    origins = {row["origin"] for row in rows}
+    destinations = {row["destination"] for row in rows}
+    with_normal = sum(row.get("normal_fare_lkr") is not None for row in rows)
+    with_semi = sum(row.get("semi_luxury_fare_lkr") is not None for row in rows)
+    with_luxury = sum(row.get("luxury_fare_lkr") is not None for row in rows)
+
+    typer.echo(f"Routes:                {len(rows)}")
+    typer.echo(f"Unique origins:        {len(origins)}")
+    typer.echo(f"Unique destinations:   {len(destinations)}")
+    typer.echo(f"Normal fares:          {with_normal}")
+    typer.echo(f"Semi-luxury fares:     {with_semi}")
+    typer.echo(f"Luxury/AC fares:       {with_luxury}")
 
 
 if __name__ == "__main__":

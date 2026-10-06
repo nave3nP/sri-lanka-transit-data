@@ -2,7 +2,7 @@
 
 Open, developer-friendly Sri Lankan public transport data built from official sources.
 
-> Status: **v0.1 starter** — source discovery + normalized route schema + privacy-safe sample dataset.
+> Status: **v0.2** — NTC source discovery + current inter-provincial route/fare extraction.
 
 ## Why this exists
 
@@ -10,109 +10,133 @@ Sri Lankan public transport information is published across web pages, PDFs, tim
 
 The goal is **data infrastructure**, not another bus booking app.
 
-## V0.1 scope
+## Current scope
 
-V0.1 focuses on **inter-provincial bus routes published by the National Transport Commission (NTC)**.
+The current build focuses on **inter-provincial bus routes published by the National Transport Commission (NTC)**.
 
-The project currently provides:
-
-- official-source discovery from NTC pages
-- a stable route snapshot schema
-- normalization helpers
-- CSV/JSON sample outputs
-- provenance fields for every record
-- tests
-- a privacy rule that excludes permit-holder personal data
-
-The first full snapshot will use route-level fields only:
+The extractor dynamically discovers the NTC's currently linked **route-wise full bus fare PDF** and derives route-level records from it. This gives us a current official source for:
 
 - route number
 - origin
 - destination
-- service class
-- licensed/operating count when published as an aggregate
-- source snapshot date
+- normal fare, when published
+- semi-luxury fare, when published
+- luxury/AC fare, when published
+- effective date, when it can be read from the source page
 - source URL
 
-## Verified official source families
-
-- NTC inter-provincial timetable pages
-- NTC bus-fare pages and route-wise fare publications
-- NTC permit-summary publications
-- NTC National Transport Statistics reports
-
-Detailed route annexures in the latest statistics publication are labelled **"As at 2022"**, so this repository preserves that date instead of presenting them as 2026 data.
+The project does **not** hard-code one revision date. When the NTC replaces the current fare publication, discovery should select the newly linked document.
 
 ## Privacy boundary
 
-Some official permit publications contain operator names, addresses and vehicle identifiers. This project intentionally does **not** republish those fields. See [DATA_POLICY.md](DATA_POLICY.md).
+Some NTC permit publications contain operator names, addresses, bus registration numbers and other person/vehicle-level details. This project intentionally does **not** republish those fields. See [DATA_POLICY.md](DATA_POLICY.md).
 
 ## Quick start
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
-pip install -e '.[dev]'
-
-sltransit discover
+python -m pip install -e '.[dev]'
 pytest
 ```
 
-To print discovered official source links as JSON:
+### Discover official NTC resources
+
+```bash
+sltransit discover
+```
+
+Use `--all` only for diagnostics if you want the general NTC navigation links too:
+
+```bash
+sltransit discover --all
+```
+
+JSON output:
 
 ```bash
 sltransit discover --json
 ```
 
-## Data model
+### Build the route dataset
 
-Example record:
+```bash
+sltransit build-routes
+```
+
+This writes:
+
+```text
+data/current/routes.csv
+data/current/routes.json
+```
+
+Then inspect the generated dataset:
+
+```bash
+sltransit stats
+```
+
+## Route record
+
+Example shape:
 
 ```json
 {
   "route_number": "1",
-  "origin": "Colombo-11",
+  "origin": "Colombo",
   "destination": "Kandy",
-  "service_class": "normal",
-  "vehicle_count": 91,
-  "snapshot_date": "2022-12-31",
+  "normal_fare_lkr": "521.00",
+  "semi_luxury_fare_lkr": null,
+  "luxury_fare_lkr": "868.00",
+  "effective_from": "2026-07-06",
   "source_name": "National Transport Commission",
-  "source_url": "https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf"
+  "source_url": "https://www.ntc.gov.lk/.../Inter%20Provincial%20Full%20Bus%20Fare.pdf"
 }
 ```
 
-`origin` and `destination` retain the official source spelling. Optional normalized fields can be added later without destroying source fidelity.
+Values above illustrate the schema; generated output is always taken from the current official publication discovered at runtime.
 
 ## Repository layout
 
 ```text
 src/sl_transit_data/
+  build.py
   cli.py
   models.py
   normalize.py
   sources/ntc.py
+  parsers/ntc_fares.py
   parsers/ntc_statistics.py
 
 data/sample/
-  routes.csv
-  routes.json
+data/current/             # generated locally; not required to exist before first build
 
 tests/
 docs/
 ```
 
+## Data quality rules
+
+- preserve official route number and place spellings
+- keep source provenance on every record
+- do not infer missing fares
+- do not treat an old statistics annexure as current data
+- deduplicate only exact route/origin/destination triples
+- fail the build when no route rows can be extracted
+
 ## Roadmap
 
-- **v0.1** — inter-provincial route schema, official-source discovery, historical NTC snapshot
+- **v0.1** — project foundation and historical route schema
 - **v0.2** — current route/fare extraction from NTC publications
-- **v0.3** — stops/fare stages and route-stop relationships
+- **v0.3** — fare stages, stops and route-stop relationships
 - **v0.4** — railway stations and train services
 - **v0.5** — coordinates and route geometry
 - **v1.0** — GTFS-compatible export
 
 ## Source attribution
 
-This project is independent and is not affiliated with the National Transport Commission or Government of Sri Lanka. Source documents remain the property of their respective publishers. Each data record should retain enough provenance to trace it back to the official source.
+This project is independent and is not affiliated with the National Transport Commission or Government of Sri Lanka. Source documents remain the property of their respective publishers. Each generated record retains provenance back to its official source.
 
 ## License
 

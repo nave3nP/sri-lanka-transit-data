@@ -1,4 +1,5 @@
 from datetime import date
+from decimal import Decimal
 from enum import StrEnum
 
 from pydantic import AnyHttpUrl, BaseModel, Field
@@ -14,11 +15,27 @@ class ServiceClass(StrEnum):
 
 
 class RouteSnapshot(BaseModel):
+    """Historical route/service snapshot from NTC statistics publications."""
+
     route_number: str = Field(min_length=1)
     origin: str = Field(min_length=1)
     destination: str = Field(min_length=1)
     service_class: ServiceClass
     vehicle_count: int | None = Field(default=None, ge=0)
     snapshot_date: date
+    source_name: str = "National Transport Commission"
+    source_url: AnyHttpUrl
+
+
+class RouteFareRecord(BaseModel):
+    """Route-level record extracted from an official NTC full-fare publication."""
+
+    route_number: str = Field(min_length=1)
+    origin: str = Field(min_length=1)
+    destination: str = Field(min_length=1)
+    normal_fare_lkr: Decimal | None = Field(default=None, ge=0)
+    semi_luxury_fare_lkr: Decimal | None = Field(default=None, ge=0)
+    luxury_fare_lkr: Decimal | None = Field(default=None, ge=0)
+    effective_from: date | None = None
     source_name: str = "National Transport Commission"
     source_url: AnyHttpUrl

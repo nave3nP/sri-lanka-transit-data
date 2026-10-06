@@ -1,14 +1,21 @@
-# Route snapshot schema
+# Current route/fare schema
 
 | Field | Type | Required | Description |
 |---|---|---:|---|
-| `route_number` | string | yes | Route identifier exactly as published |
-| `origin` | string | yes | Source spelling of origin |
-| `destination` | string | yes | Source spelling of destination |
-| `service_class` | enum | yes | normal, semi_luxury, luxury, super_luxury, expressway, unknown |
-| `vehicle_count` | integer/null | no | Aggregate count when officially published |
-| `snapshot_date` | date | yes | Date the source says the data applies to |
+| `route_number` | string | yes | Route identifier as published by NTC |
+| `origin` | string | yes | Official source spelling of origin |
+| `destination` | string | yes | Official source spelling of destination |
+| `normal_fare_lkr` | decimal/null | no | Full-route normal-service fare |
+| `semi_luxury_fare_lkr` | decimal/null | no | Full-route semi-luxury fare |
+| `luxury_fare_lkr` | decimal/null | no | Full-route luxury/AC fare |
+| `effective_from` | date/null | no | Effective date detected from the official source page |
 | `source_name` | string | yes | Publishing authority |
-| `source_url` | URL | yes | Original official source |
+| `source_url` | URL | yes | Official NTC publication used for extraction |
 
-A future schema version may add normalized place identifiers, stop sequences, coordinates, fares, schedule/calendar information and GTFS mappings.
+## Historical schema
+
+`RouteSnapshot` remains available for dated NTC statistics annexures. Historical records use a `snapshot_date`, service class and optional aggregate vehicle count and are intentionally kept separate from the current fare-derived route records.
+
+## Future extensions
+
+Planned additions include stable normalized place IDs, stop sequences, coordinates, route geometry, schedule/calendar information and GTFS mappings.
