@@ -1,6 +1,6 @@
 # sri-lanka-transit-data
 
-Open, developer-friendly Sri Lankan public transport data built from official sources.
+An unofficial, community-maintained open-data project for Sri Lankan public transport, built from official sources.
 
 > Status: **v0.2** — NTC source discovery + current inter-provincial route/fare extraction.
 
@@ -26,6 +26,10 @@ The extractor dynamically discovers the NTC's currently linked **route-wise full
 - source URL
 
 The project does **not** hard-code one revision date. When the NTC replaces the current fare publication, discovery should select the newly linked document.
+
+## Current dataset
+
+The current dataset contains **433 routes** generated from the **2026 NTC inter-provincial fare publication**. Source URLs are included in the generated records and should be used to revalidate the data against the official NTC sources, since publications and route data may change.
 
 ## Privacy boundary
 
@@ -136,7 +140,7 @@ docs/
 
 ## Source attribution
 
-This project is independent and is not affiliated with the National Transport Commission or Government of Sri Lanka. Source documents remain the property of their respective publishers. Each generated record retains provenance back to its official source.
+This is an unofficial community/open-data project. It is independent and is not affiliated with the National Transport Commission or Government of Sri Lanka. Source documents remain the property of their respective publishers. Each generated record retains provenance back to its official source.
 
 ## License
 
