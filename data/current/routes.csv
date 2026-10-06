@@ -1,0 +1,434 @@
+route_number,origin,destination,normal_fare_lkr,semi_luxury_fare_lkr,luxury_fare_lkr,effective_from,source_name,source_url
+1,ඛකාළඹ,මහනවු ර,521.00,,1018.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1-1,ඛකාළඹ,කෑගලල්,361.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1-1/245,මගී මවු,කෑගලල්,338.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1-2,ඛකාළඹ,මාවනැලල්,413.00,,812.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1-3,ඛකාළඹ,වරකාඛපාල,268.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1-4,ඛකාළඹ,ගලපටි මඩ,315.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1/245,මගී මවු,මහනවු ර,513.00,,1002.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1/627-5,ඛකාළඹ,රපූ හ,930.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1/627,ඛකාළඹ,නලි ද් ණඩ් ාහනි න්,879.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+1/744,ඛකාළඹ,පදයි පැලැලල්,741.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2,ඛකාළඹ,මාතර,681.00,1022.00,1320.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-1,ඛකාළඹ,ගාලල්,496.00,,970.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-3,ඛකාළඹ,අමබ් ලනඛ් ගාඩ,376.00,,737.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-4,ඛකාළඹ,යටයි න,758.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-6,ඛකාළඹ,ඛදයයි නද් ර,844.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-9,ඛකාළඹ,ඛදයයි නද් ර,819.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-10,ඛකාළඹ,ඛදයයි නද් ර,836.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2-12,ඛකාළඹ,කරි නි ද්,802.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/13,ඛකාළඹ,මාවරල,853.00,,1635.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/4-3,මාතර,අනරු ාධපරු ය,1517.00,2276.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/8,මාතර,මාතඛල,1293.00,1940.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/48,මාතර,කදරු ඛු වල,1613.00,2420.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/187,මාතර,කටනු ායක,810.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/366,ඛකාළඹ,අකරු ැ ේ,707.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/368,ඛකාළඹ,ඌරඛු බාකක්,939.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+2/382,ඛකාළඹ,අකරු ැ ේ,673.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3,ඛකාළඹ,කතරගම,1165.00,1748.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3-1,ඛකාළඹ,ඇඹලි පි ටි යි,724.00,1086.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3-4,ඛකාළඹ,හමබ් නඛ් තාට,955.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3/15/87,හමබ් නඛ් තාට,යාපනය,2400.00,3600.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3/363,ඛකාළඹ,වල ේමලු ල්,930.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3/461-5,ඛකාළඹ,ඛකාඛලානන්,836.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+3/497,ඛකාළඹ,සරූ යි වැව,819.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4,ඛකාළඹ,මනන් ාරම,1325.00,1988.00,2545.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-1,ඛකාළඹ,තඛලයමි නන් ාරම,1458.00,2187.00,2789.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-3,ඛකාළඹ,අනරු ාධපරු ය,861.00,1292.00,1651.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-3/141,පානදරු,අනරු ාධපරු ය,963.00,1445.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-3/842-1,ඛකාළඹ,පලු ම් ඛු ේ,1317.00,1976.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-7,ඛකාළඹ,පතු ත් ලම,555.00,,1082.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-9,ඛකාළඹ,ආනමඩවු,530.00,,1034.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-10,ඛකාළඹ,එළවු නක් ලු ම,681.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-11,ඛකාළඹ,හලාවත,346.00,,677.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4-13,පතු ත් ලම,මනන් ාරම,793.00,1190.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4/86,පතු ත් ලම,කලම් ඛු න්,1333.00,2000.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4/86-10,කලප් ටි යි,ඛපාු වලි,1765.00,2648.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+4/844,ඛකාළඹ,ශප්‍රී රු,1309.00,1964.00,2515.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+5,ඛකාළඹ,කරු ණු ෑගල,413.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+5-11,ඛකාළඹ,වාරයි ඛපාල,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+5/57/540,කටනු ායක,ගලන් ෑව,810.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+5/245,කටනු ායක,කරු ණු ෑගල,331.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+6,ඛකාළඹ,කරු ණු ෑගල,413.00,,812.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+6/57/540,ඛකාළඹ,ගලන් ෑව,905.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+7,ඛකාළඹ,කලප් ටි යි,707.00,1061.00,1365.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+7-1,මගී මවු,කලප් ටි යි,564.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+8,ඛකාළඹ,මාතඛල,632.00,,1226.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+9,ඛකාළඹ,ඛතලඛ් දනයි,640.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+9-1,ඛකාළඹ,වතඛ් තග් ම,582.00,,1130.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+9-2,ඛකාළඹ,දගි න,598.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+10,කතරගම,මහනවු ර,1197.00,1796.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+11,මාතර,රතන් පරු,750.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+11-1,මාතර,ඇඹලි පි ටි යි,413.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+11-1-1,මාතර,ඇඹලි පි ටි යි,398.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+11-3,මාතර,සරූ යි වැව,521.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+11/342,මාතර,ඇඹලි පි ටි යි,413.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+13-2,ඛකාළඹ,ඩයගම,750.00,1125.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+14,මහනවු ර,ඛමාණරාගල,758.00,1137.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/87,ඛකාළඹ,යාපනය,1733.00,2600.00,3320.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-1,ඛකාළඹ,අනරු ාධපරු ය,989.00,,1891.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-1-1,ඛකාළඹ,අනරු ාධපරු ය,955.00,1433.00,1827.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-4,ඛකාළඹ,ගලන් ෑව,853.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-5,කරු ණු ෑගල,කැකරි ාව,361.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-5/544-1,කරු ණු ෑගල,බලු න් ෑව,398.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-6,ඛකාළඹ,ගඛලන්ි ඳනු වු ැව,905.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-7,ඛකාළඹ,වේනයි ාව,1117.00,1676.00,2131.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-11,ඛකාළඹ,ජානකපරු,1501.00,2252.00,2868.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-17,කරු ණු ෑගල,අනරු ාධපරු ය,590.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-18,කෑගලල්,වේනයි ාව,861.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15-22/87/769,ඛමාරටවු,කනක් න්ු ඛර්,1853.00,,3551.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/82,ඛකාළඹ,මලු තේි,1525.00,,2913.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/87/759,ඛකාළඹ,ඛේදරු ු ඩවු,1709.00,2564.00,3272.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/819,ඛකාළඹ,නනද් කි ඩාල,1693.00,2540.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/825,ඛකාළඹ,දටු වු ැව,972.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/835,ඛකාළඹ,ඛහාඛරාේපතාන,1117.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+15/968,ඛකාළඹ,වෑවල,750.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+16,ඛකාළඹ,නාවලපටි යි,632.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+16-2,ඛකාළඹ,හැටන්,793.00,,1523.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17,පානදරු,මහනවු ර,640.00,960.00,1242.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17-1,පානදරු,කරු ණු ෑගල,530.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+64/98,පානදරු,අමප් ාර,1441.00,2162.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+67,ඛකාළඹ,රකව් ාන,615.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+67-1,ඛකාළඹ,ඛකාඛලානන්,767.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+68/218,කතරගම,යාපනය,2248.00,3372.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+68/580,කතරගම,යාපනය,2125.00,3188.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69,මහනවු ර,රතන් පරු,590.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69-1,මහනවු ර,ඇඹලි පි ටි යි,930.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69-4,මහනවු ර,අව ි ේ ාඛේලල්,406.00,609.00,797.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69/15-7,ඇඹලි පි ටි යි,වේනයි ාව,1573.00,2360.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69/15-7/87,වල ේමලු ල්,යාපනය,2360.00,3540.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69/15-8,ඇඹලි පි ටි යි,අනරු ාධපරු ය,1450.00,2175.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69/15/87,හමබ් නඛ් තාට,වේනයි ාව,1765.00,2648.00,3380.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+69/15/87-1,ඇඹලි පි ටි යි,යාපනය,2181.00,,4181.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+75-1,බදලු ල්,අමප් ාර,665.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+76/218/314,බදලු ල්,තක්‍රි ණු ාමලය,1277.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+78,ඛකාළඹ,නාවලපටි යි,505.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+79,ඛකාළඹ,නවු රඑළයි,844.00,1266.00,1619.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+79-1,ඛකාළඹ,වැලමි ඩ,980.00,1470.00,1875.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+79/743-1,ඛකාළඹ,උඩපු සු ු ැලල් ාව,1031.00,1547.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+81/48,පතු ත් ලම,මඩකලපවු,1325.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+82,ඛකාළඹ,මලු තේි,1492.00,2238.00,2853.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+82/580/22,මලු තේි,අමප් ාර,1813.00,2720.00,3471.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+83,වේනයි ාව,මනන් ාරම,361.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+84/580/314,මනන් ාරම,දයි තලාව,1645.00,2468.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86,මඩකලපවු,යාපනය,1661.00,2492.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86-1,වේනයි ාව,මඩකලපවු,1040.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86-2,වේනයි ාව,අකක් ඛරයපි ත්ු,1293.00,1940.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86-6,වේනයි ාව,කලම් ඛු න්,1205.00,1808.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86-7,තරි කු ඛ් කාවලි,යාපනය,1965.00,2948.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86-8,කලම් ඛු න්,කලි ඛි නාච්චි,1533.00,2300.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86-9,වේනයි ාව,තරි කු ඛ් කාවලි,1349.00,2024.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+86/218/22,වේනයි ාව,අමප් ාර,1533.00,2300.00,2928.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87,ඛකාළඹ,යාපනය,1701.00,2552.00,3256.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87-2,ඛකාළඹ,වේනයි ාව,1083.00,1625.00,2067.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87-3,වේනයි ාව,යාපනය,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87-5/759,පානදරු,ඛේදරු ු ඩවු,1773.00,2660.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87-5/782,පානදරු,කඛරයනි ගර්,1917.00,2876.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87-6,මඩ,යාපනය,844.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87-6-1,ඛකාළඹ,කලි ඛි නාච්චි,1407.00,2111.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87/759,ඛකාළඹ,ඛේදරු ු ඩවු,1677.00,2516.00,3208.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87/769,ඛකාළඹ,කනක් න්ු ඛර්,1757.00,2636.00,3365.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87/816,ඛකාළඹු,නකු ක් ායි,1357.00,2036.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87/816-5,ඛකාළඹ,නටට් ානක් ණඩ් ල,1407.00,2111.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+87/903-1,ඛකාළඹ,ඛබෝග ේවැව,1229.00,1844.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+88,තක්‍රි ණු ාමලය,යාපනය,1092.00,1638.00,2083.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+88-2,වේනයි ාව,තක්‍රි ණු ාමලය,445.00,668.00,874.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+88-6,මනන් ාරම,තක්‍රි ණු ාමලය,784.00,1176.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+92-4,ඛකාළඹ,කලු යි ාපටි යි,376.00,,737.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+92-5,මගී මවු,කලු යි ාපටි යි,246.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+92/929,ඛකාළඹ,කලු යි ාපටි යි,391.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+92/929-1,ඛකාළඹ,පඬවු ේනවු ර,462.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98,ඛකාළඹ,අකක් ඛරයපි ත්ු,1621.00,2432.00,3096.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-1,ඛකාළඹ,අමප් ාර,1557.00,2336.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-2,ඛකාළඹ,ඛමාණරාගල,1157.00,,2211.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-3,ඛකාළඹ,කලම් ඛු න්,1653.00,2480.00,3160.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-4,ඛකාළඹ,ඛපාු වලි,1450.00,2175.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-6,ඛකාළඹ,බලංඛගාඩ,590.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-8,ඛකාළඹ,පානම,1525.00,2288.00,2913.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-11,ඛකාළඹ,බඩලක් ඹු රු,1125.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-17,ඛකාළඹ,අකක් ඛරයපි ත්ු,1661.00,2492.00,3176.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98-19,ඛකාළඹ,කලම් ඛු න්,1709.00,,3272.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98/486-1,ඛකාළඹ,ඛේලඔි ය,750.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+98/487,ඛකාළඹ,වැලපි තයාය,784.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99,ඛකාළඹ,බදලු ල්,1117.00,1676.00,2131.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99-4,ඛකාළඹ,බලංඛගාඩ,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99-8,ඛකාළඹ,ප ේ ර,1213.00,1820.00,2323.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99-9,ඛකාළඹ,ලණු ගු ල,1317.00,1976.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99-10,ඛකාළඹ,වැලමි ඩ,1083.00,1625.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99/314,ඛකාළඹ,මගී හකවි ලු,1237.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+99/318,ඛකාළඹ,මඛඩාල්ි ම,1277.00,1916.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122,ඛකාළඹ,රතන් පරු,453.00,,890.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122-2,ඛකාළඹ,රතන් පරු,453.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122-5,ඛකා ේගම,රතන් පරු,268.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/98-19,ඛකාළඹ,ඔබඛ් බඛගාඩ,1245.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/98/199/02,ඛකාළඹ,මැදගම,1325.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/98/236,ඛකාළඹ,මාළගි ාවලි,1237.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210,ඛකාළඹ,ඇඹලි පි ටි යි,793.00,,1523.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210-1,ඛකාළඹ,සරූ යි වැව,905.00,1358.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210-2,ඛකාළඹ,මදි ඛ් දනයි,888.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210-4,ඛකාළඹ,අඟණු ඛු කාලපෑලැ ේ,963.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210-5,ඛකාළඹ,ඛ වනගල,836.00,1254.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210/168,ඛකාළඹ,ඌරඛු බාකක්,947.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/210/211,ඛකාළඹ,හමබ් නඛ් තාට,997.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+122/467,ඛකාළඹ,රකව් ාන,681.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+126/69,පානදරු,මාතඛල,844.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+168-2,ඌරඛු බාකක්,කෑලල්,139.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17/6,බතත් රමලු ල්,කරු ණු ෑගල,413.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17/15-1,පානදරු,අනරු ාධපරු ය,1075.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17/48,පානදරු,කදරු ඛු වල,1083.00,1625.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17/49,පානදරු,තක්‍රි ණු ාමලය,1237.00,1856.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+17/255,මහනවු ර,පානදරු,648.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+18-2,ඛකාළඹ,හැටන්,547.00,821.00,1066.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+18-6,ඛකාළඹ,බගවනත් ලාව,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+18-7,ඛකාළඹ,තලවකැඛල,624.00,,1210.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+18/727,ඛකාළඹ,උඩපු ු ේ ැලල් ාව,963.00,1445.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+19-2,ඛකාළඹ,ගමඛ් පාල,555.00,,1082.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+21,මහනවු ර,බදලු ල්,590.00,885.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+21-6,ඛකාළඹ,බදලු ල්,1100.00,1650.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+21/1/245,බදලු ල්,කටනු ායක,1057.00,,2019.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+21/910-1,ඛකාළඹ,කලම් ඛු න්,1549.00,2324.00,2958.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-1,මහනවු ර,අකක් ඛරයපි ත්ු,1031.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-2,මහනවු ර,අමප් ාර,913.00,,1747.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-3,මහනවු ර,ටැමප් ටි යි,707.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-4,මහයි ංගනය,අමප් ාර,521.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-5,මහනවු ර,මහයි ංගනය,406.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-6,මහනවු රි,රපි රු,615.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-6-1,මහනවු ර,ඛදහඅි තත් කණ්ි ය,582.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-6-2,මහනවු ර,නවු රගල,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-7,ඛකාළඹ,කලම් ඛු න්,1525.00,,2913.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-8,ඛකාළඹ,අමප් ාර,1407.00,2111.00,2695.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22-9,ඛකාළඹ,නනි ද් වරූ ්,1517.00,2276.00,2898.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22/75,මහනවු ර,අමප් ාර,939.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22/218,මහනවු ර,ප ු ේ ැලවනි න්,648.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22/218/75,අමප් ාර,අනරු ාධපරු ය,1416.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+22/756/48,කරු ණු ෑගල,අමප් ාර,1100.00,1650.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+23,අව ි ේ ාඛේලල්,කිු ලග් ල,207.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+25,ඌරඛු බාකක්,වනද් ම,689.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+25-1,ඇඹලි පි ටි යි,ඛවඛහරගල,1083.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+25/76,ඇඹලි පි ටි යි,තක්‍රි ණු ාමලය,1765.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+25/27/218,ඇඹලි පි ටි යි,වැලකි නද්,1221.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+25/363,මලු ටයි න,ඛමාණරාගල,758.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+26,ඛකාළඹ,හකම් ණ,784.00,,1507.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+26-1,ඛකාළඹ,මදි ඛ් දනයි,955.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+26-3,ඛකාළඹ,ඛදයයි නද් ර,844.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+27/218/49,හමබ් නඛ් තාට,තක්‍රි ණු ාමලය,1773.00,2660.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+27/218/58,වැලල් වාය,අනරු ාධපරු ය,1349.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+27/218/75,තණමලව් ලි,අනරු ාධපරු ය,1565.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+31,මාතර,බණඩ් ාරඛවල,930.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+31-1,මාතර,නවු රඑළයි,1173.00,1760.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+31-2,මාතර,බදලු ල්,989.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32,ඛකාළඹ,කතරගම,1245.00,1868.00,2387.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-1,ඛකාළඹ,හමබ් නඛ් තාට,1040.00,1560.00,1987.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-2,ඛකාළඹ,ලණු ගු මඛ් වඛහර,1205.00,1808.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-4,ඛකාළඹ,තංගලල්,861.00,1292.00,1651.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-4/87,තංගලල්,යාපනය,2504.00,3756.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-5,ඛකාළඹ,මදි ඛ් දනයි,1040.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-6,ඇලප් ටි යි,කතරගම,980.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-7,ගාලල්,කතරගම,767.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-7/1,වල ේමලු ල්,මහනවු ර,1390.00,2085.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32/49,තංගලල්,තක්‍රි ණු ාමලය,1933.00,2900.00,3704.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32-87-3,තංගලල්,මලු තේි,2312.00,3468.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32/493,ඛකාළඹ,අඟණු ඛු කාලපෑලැ ේ,947.00,1421.00,1811.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+32/574,ඛකාළඹ,අඟණු ඛු කාලපැලැ ේ,1023.00,1535.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+34-3,මගී මවු,කරු ණු ෑගල,338.00,,662.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+34-4,මගී මවු,ගරි උි ලල්,215.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+35-1,මාතර,අමප් ාර,1285.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+35-3,මාතර,ඛමාණරාගල,879.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+35/881-5,මාතර,කලම් ඛු න්,1467.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+35/881-6,ගාලල්,කලම් ඛු න්,1645.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+35/935,ගාලල්,මඩකලපවු,1677.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+38,ඛකාළඹිි,ල,1083.00,1625.00,2067.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+38-1,ඛකාළඹ,මහයි ංගනය,913.00,1370.00,1747.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+38-3,ඛකාළඹ,ඛදහඅි තත් කණ්ි ය,1092.00,1638.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+38-4,ඛකාළඹ,අමප් ාර,1433.00,2150.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+38-6,ඛකාළඹ,මගී හකවි ලු,1109.00,1664.00,2115.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+38/75,ඛකාළඹ,අමප් ාර,1433.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-1/962,මහනවු ර,ඛ ෝමාවතයි,775.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-2,මහනවු ර,කදරු ඛු වල,615.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-2/686,මහනවු රි,මඛ් පාකණු,758.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-2/962-1,මහනවු ර,සංුගාවලි,716.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-2/962,මහනවු ර,සංුගාවලි,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-3,මහනවු ර,බදු ධ් යාය,615.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-10,මහනවු ර,ඕනෑගම,673.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-11,මහනවු ර,අරණු පරු,802.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41-12/48,ගමඛ් පාල,මඩකලපවු,1100.00,1650.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+41/48,මහනවු ර,මඩකලපවු,1006.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42,ඛකාළඹ,උඩගු ම,582.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42-2,මහනවු ර,අනරු ාධපරු ය,640.00,,1242.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42-5,මහනවු ර,ඛනාච්චි යාගම,716.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42-8,ඛකාළඹ,මාපලගම,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42-9,ඛකාළඹ,තවලම,521.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42-14,මාතඛල,කැකරි ාව,307.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+211,ඇඹලි පි ටි යි,හමබ් නඛ් තාට,261.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+211/69/45,හමබ් නඛ් තාට,තක්‍රි ණු ාමලය,1909.00,2864.00,3659.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+217/022-004,ඛදහඅි තත් කණ්ි ය,අමප් ාර,698.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+218-2,මහයි ංගනය,කදරු ඛු වල,406.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+218-4,බදලු ල්,ඛවඛහරගල,598.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+218-6,බදලු ල්,රපි රු,547.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+218-8,මහයි ංගනය,මනි ඛ් නර් යි,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+218/685,ඛදහඅි තත් කණ්ි ය,හඟරු නඛ් කත,538.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+221-1,මහයි ංගනයි,රපි රු,246.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+226,බලංඛගාඩ,බණඩ් ාරඛවල,338.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+234/580/87,ඛමාණරාගල,යාපනය,2053.00,3080.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+234/580/84,ඛමාණරාගල,මනන් ාරම,1621.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+245-1/182/18-2,මගී මවු,හැටන්,733.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+270/17/2,මගී මවු,මාතර,963.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+270/228/3,මගී මවු,කතරගම,1317.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+285/1,මු ගම,මහනවු ර,784.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+285/6/15-12,මු ගම,අනරු ාධපරු ය,1213.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+301/218,ල,කදරු ඛු වල,573.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+303-1,ඛමාණරාගල,පානම,398.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+311-2,නවු රඑළයි,වැලමි ඩ,177.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+311/488/98,නවු රඑළයි,අමප් ාර,1057.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+312/218,ගලඋඩ,සරූ යි ඛපාකණු,521.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+314/580/15-7,බණඩ් ාරඛවල,වේනයි ාව,1365.00,2048.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+314/580/42,බදලු ල්,අනරු ාධපරු ය,1109.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+314/580/87,බදලු ල්,යාපනය,1845.00,2768.00,3535.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+315/1,ඛහාරණ,මහනවු ර,598.00,897.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+315/1/30,ඛහාරණ,වාකඛර්,1565.00,2348.00,2988.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+333,මාතර,කතරගම,598.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+335-1,ත ි ේ,තණමලව් ලි,170.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+339-4,ඇඹලි පි ටි යි,මදි ඛ් දනයි,163.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+345,තහි ඛගාඩ,කතරගම,564.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+348,නටි ට් ඹවු,රවු නව් ැලල්,177.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-2,පලී ල්,සරූ යි වැව,406.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-2-1,හකම් ණ,සරූ යි වැව,361.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-5,කඹරු පු ටි යි,වහි ාරගල,436.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-6,ඇඹලි පි ටි යි,මදි ඛ් දනයි,170.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-11,ඇඹලි පි ටි යි,වල ේමලු ල්,223.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-12,මාතර,ඇඹලි පි ටි යි,406.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-13,ඇඹලි පි ටි යි,කරාපටි යි,573.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363-18,වල ේමලු ල්,වැලආි ර,323.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+363/98,ඌරඛු බාකක්,වනද් ම,698.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+366-2,ඛකාළඹ,රදාඛවල,802.00,,1539.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+377-2,ඛකාළඹ,උඩගු ම,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+393,ඛකාළඹ,යකක් ලමලු ල්,582.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+393-2,ඛකාළඹ,බදඛ් දග් ම,479.00,,938.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+399,මු ගම,පටි ගි ල,192.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+401,ඛකාළඹ,ඇලප් ටි යි,398.00,,782.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+401-1,අළතු ග් ම,ඇලප් ටි යි,170.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+403,මු ගම,ඛනළවු,276.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+449,ඛහාරණ,කරඳන,185.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+450,පානදරු,රතන් පරු,323.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+458/1,මු ගම,මහනවු ර,741.00,1112.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+458/15/87,මු ගම,යාපනය,1941.00,2912.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+470,අව ි ේ ාඛේලල්,ඇහැලයි ඛගාඩ,108.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+470-2,අව ි ේ ාඛේලල්,රතන් පරු,223.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+473/7,ඛකාළඹ,කලවාන,479.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+482,මු ගම,කලවාන,223.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+482/98,අලතු ග් ම,අකක් ඛරයපි ත්ු,1669.00,2504.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+488,බලංඛගාඩ,හැටන්,346.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+493-1,ඇඹලි පි ටි යි,ඛබලඅි තත්,261.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+493-2,මාතර,කරි ඉි බබ් නආ් ර,428.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+493-3,හකම් ණ,ඇඹලි පි ටි යි,307.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+493-4,ගාලල්,ඇඹලි පි ටි යි,573.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+497,ඇඹලි පි ටි යි,සරූ යි වැව,139.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+507,කරු ණු ෑගල,කෑගලල්,185.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+508,කරු ණු ෑගල,රඹකු ක් න,155.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+509,කරු ණු ෑගල,රඹකු ක් න,163.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+548,කරු ණු ෑගල,කැකරි ාව,406.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+548-1,කරු ණු ෑගල,ගලන් ෑව,421.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+549,කරු ණු ෑගල,දඹලු ල්,276.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+549-1,කරු ණු ෑගල,වෑවල,361.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+549-4,කරු ණු ෑගල,ගලක් රි යි ාගම,368.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+549/499,කරු ණු ෑගල,සගී රි යි,353.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+556,කරු ණු ෑගල,මාතඛල,268.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+564-6,කරු ණු ෑගල,මරි ි ේ ල,238.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+566,රඹකු ක් න,මාවතගම,123.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+581-1,මාතඛල,කදරු ඛු වල,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+581-3,මාතඛල,කදරු ඛු වල,513.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+602,මහනවු ර,කරු ණු ෑගල,223.00,,437.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+626/43/87,නවු රඑළයි,යාපනය,1869.00,2804.00,3583.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+662,මහනවු ර,කෑගලල්,207.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+662-1,මහනවු ර,මාවනැලල්,155.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+670,නටි ට් ඹවු,වරකාඛපාල,115.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+674-1,ඛකාළඹ,ඛකාටයි ාකඹු රු,338.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+674-3,අව ි ේ ාඛේලල්,කෑගලල්,253.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+677,ඛකාළඹ,බලු තඛ් කාහපු ටි යි,353.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42/369,ඛකාළඹ,ඕපාත,632.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42/384-2,ඛකාළඹ,ඛබලඅි තත් කඹු රු,853.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42/410,ඛකාළඹ,තවලම,564.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42/430,ඛකාළඹ,ඛමාරවක,640.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42/825,මහනවු ර,කහටග ේදගි ලි යි,681.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+42/825/835,මහනවු ර,ඛගෝමරනක් ඩවල,861.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+43,මහනවු ර,අනරු ාධපරු ය,606.00,,1178.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+43-1,මහනවු ර,මනන් ාරම,1023.00,1535.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+43/87,මහනවු ර,යාපනය,1399.00,2099.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+43/857,මහනවු ර,වේනයි ාව,767.00,1151.00,1475.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+45,මහනවු ර,තක්‍රි ණු ාමලය,775.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+45/950,මහනවු ර,මතු රූ ්,896.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+46,කෑගලල්,කදරු ඛු වල,707.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+47-3,මහනවු ර,වැලමි ඩ,521.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+47-1/43/87,දයි තලාව,යාපනය,2029.00,3044.00,3889.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+47-3/328,මහනවු ර,ලණූ වු තත්,573.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48,ඛකාළඹ,කලම් ඛු න්,1509.00,2264.00,2883.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-1,ඛකාළඹ,මඩකලපවු,1341.00,2012.00,2575.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-2,ඛකාළඹ,දයි ඛ නප් රු,1006.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-3,ඛකාළඹ,කදරු ඛු වල,963.00,1445.00,1843.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-4,ඛකාළඹ,මැදරි ගි රි යි,980.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-5,ඛකාළඹ,ඔේඩමාවි,1205.00,1808.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-8,කරු ණු ෑගල,කදරු ඛු වල,564.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-9,කරු ණු ෑගල,හඟි රු කඛ් ගාඩ,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-10,කදරු ඛු වල,මඩකලපවු,406.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-12,ඛකාළඹ,අකක් ඛරයපි ත්ු,1597.00,2396.00,3048.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-12/962,අකක් ඛරයපි ත්ු,සංුගාවලි,793.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-13,ඛකාළඹ,තරි කු ඛ් කෝවලි,1653.00,2480.00,3160.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-14,ඛකාළඹ,කාතත් නක්,1373.00,2060.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-15,ඛකාළඹ,සංුගාවලි,1066.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-16,ඛකාළඹ,මාදරු ඔු ය,1181.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-17,ඛකාළඹ,වැලකි නද්,1066.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-19,කදරු ඛු වල,කාතත් නක්,436.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-20,ඛකාළඹ,අඹග ේවැව,1075.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-27,කරු ණු ෑගල,වැලකි නද්,665.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-27/218,මහයි ංගනය,කරු ළු බු ැදද්,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-29,කදරු ඛු වල,කලම් ඛු න්,573.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-31,ඛකාළඹ,ඛකාකඅ් ි ඛ ෝඛල,1441.00,2162.00,2757.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48-33,ඛකාළඹ,කලහගල,1057.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48/217/29,කරු ණු ෑගල,කතරගම,1557.00,2336.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48/218,ඛකාළඹ,ඛදහඅි තත් කණ්ි ය,1173.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48/218-1,ඛකාළඹි,රපි රු,1141.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48/218-2,ඛකාළඹ,ගරි ාඳරු ඛු කෝටඛ් ට්,1269.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+48/962,කලම් ඛු න්,සංුගාවලි,698.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49,ඛකාළඹ,තක්‍රි ණු ාමලය,1125.00,1688.00,2147.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49-1,කරු ණු ෑගල,තක්‍රි ණු ාමලය,724.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49/866,ඛකාළඹ,කනි න් යි,1109.00,1664.00,2115.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49/867,ඛකාළඹ,පලු ම් ඛු ේ,1365.00,2048.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49/900,ඛකාළඹ,කචු ්චඛේල,1269.00,1904.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49/950,ඛකාළඹ,මතු ත් රූ ්,1237.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+49/950-2,ඛකාළඹ,ඛ ේරවු ලි,1157.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+52-3,මහනවු ර,හඟි රු කඛ් ගාඩ,547.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+52-3/996-2,මහනවු රි,යඹලාග ේහංදයි,681.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+52-6,මහනවු ර,අඹග ේවැව,724.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+52-8,මහනවු ර,දයි ඛ නප් රු,656.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57,ඛකාළඹ,අනරු ාධපරු ය,896.00,,1715.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57-1,ඛකාළඹ,ගලග් මවු,698.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57-2,කරු ණු ෑගල,වේනයි ාව,716.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57/3,ඛකාළඹ,වේනයි ාව,1117.00,1676.00,2131.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57-5,කරු ණු ෑගල,අනරු ාධපරු ය,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57-9,කෑගලල්,අනරු ාධපරු ය,640.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57-10,කරු ණු ෑගල,මැදවච්චි ය,615.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57-18,ඛකාළඹ,වලි ච්චි ය,1057.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57/87,ඛකාළඹ,යාපනය,1733.00,2600.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57/221/420,කළතු ර,අනරු ාධපරු ය,1075.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57/904,කරු ණු ෑගල,ඛදමටවැව,767.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57/928,ඛදමටවැව,කරු ණු ෑගල,802.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+57/978,ඛකාළඹ,කලාඔය,896.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60,ඛකාළඹ,ඛදනයි ාය,870.00,1305.00,1667.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60-1,ඛකාළඹ,අකරු ැ ේ,656.00,,1274.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60-3,ඛකාළඹ,ඛදයයි නද් ර,758.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60-4,ඛකාළඹ,ඌරඛු බාකක්,922.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60-6,ඛකාළඹ,පලඛ් ලගම,896.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60/32,ඛදනයි ාය,කතරගම,853.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+60/369,ඛකාළඹ,දෑරංගල,741.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+677-4,අව ි ේ ාඛේලල්,බලු තඛ් කාහපු ටි යි,185.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+725/43/87,හැටන්,යාපනය,1709.00,2564.00,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+750/3,ඇඹලි පි ටි යි,හමබ් නඛ් තාට,261.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+819-4,තක්‍රි ණු ාමලය,මලු තේි,741.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+825,මහනවු ර,දටු වු ැව,624.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+835,අනරු ාධපරු ය,තක්‍රි ණු ාමලය,496.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+842,අනරු ාධපරු ය,පලු ම් ඛු ේ,487.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+857,අනරු ාධපරු ය,වේනයි ාව,261.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+901/943,කලප් ටි යි,මනන් ාරම,802.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+907,මගී මවු,හලාවත,215.00,,422.00,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+909,ඛමාණරාගල,අමප් ාර,421.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
+929-1,මගී මවු,එලවි ලි,170.00,,,,National Transport Commission,https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf
