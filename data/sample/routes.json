@@ -1,0 +1,52 @@
+[
+  {
+    "route_number": "1",
+    "origin": "Colombo-11",
+    "destination": "Kandy",
+    "service_class": "normal",
+    "vehicle_count": 91,
+    "snapshot_date": "2022-12-31",
+    "source_name": "National Transport Commission",
+    "source_url": "https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf"
+  },
+  {
+    "route_number": "1-1",
+    "origin": "Kegalle",
+    "destination": "Colombo-11",
+    "service_class": "normal",
+    "vehicle_count": 23,
+    "snapshot_date": "2022-12-31",
+    "source_name": "National Transport Commission",
+    "source_url": "https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf"
+  },
+  {
+    "route_number": "1/245",
+    "origin": "Negombo",
+    "destination": "Kandy",
+    "service_class": "normal",
+    "vehicle_count": 18,
+    "snapshot_date": "2022-12-31",
+    "source_name": "National Transport Commission",
+    "source_url": "https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf"
+  },
+  {
+    "route_number": "15",
+    "origin": "Colombo-11",
+    "destination": "Jaffna",
+    "service_class": "normal",
+    "vehicle_count": 6,
+    "snapshot_date": "2022-12-31",
+    "source_name": "National Transport Commission",
+    "source_url": "https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf"
+  },
+  {
+    "route_number": "122",
+    "origin": "Ratnapura",
+    "destination": "Colombo-11",
+    "service_class": "normal",
+    "vehicle_count": 26,
+    "snapshot_date": "2022-12-31",
+    "source_name": "National Transport Commission",
+    "source_url": "https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf"
+  }
+]

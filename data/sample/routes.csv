@@ -1,0 +1,6 @@
+route_number,origin,destination,service_class,vehicle_count,snapshot_date,source_name,source_url
+1,Colombo-11,Kandy,normal,91,2022-12-31,National Transport Commission,https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf
+1-1,Kegalle,Colombo-11,normal,23,2022-12-31,National Transport Commission,https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf
+1/245,Negombo,Kandy,normal,18,2022-12-31,National Transport Commission,https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf
+15,Colombo-11,Jaffna,normal,6,2022-12-31,National Transport Commission,https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf
+122,Ratnapura,Colombo-11,normal,26,2022-12-31,National Transport Commission,https://www.ntc.gov.lk/corporate/pdf/2024/stat/Stat2024-EN.pdf
