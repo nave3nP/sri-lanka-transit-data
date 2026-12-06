@@ -3,7 +3,10 @@ name: Official source check
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 3 * * 1"
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: read
 
 jobs:
   discover:
@@ -15,7 +18,23 @@ jobs:
           python-version: "3.12"
       - run: pip install -e .
       - run: sltransit discover --json > discovered-sources.json
+        continue-on-error: true
       - uses: actions/upload-artifact@v4
         with:
           name: discovered-sources
           path: discovered-sources.json
+      - name: Review the latest fare table
+        env:
+          BASELINE_URL: ${{ vars.FARE_REVIEW_BASELINE_URL }}
+        run: |
+          if [ -n "$BASELINE_URL" ]; then
+            curl --fail --silent --show-error --location --max-time 30 --output baseline-review.json -- "$BASELINE_URL"
+            sltransit review-revision --baseline baseline-review.json --output revision-review.json
+          else
+            sltransit review-revision --output revision-review.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revision-review
+          path: revision-review.json

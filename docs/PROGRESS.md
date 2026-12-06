@@ -14,6 +14,8 @@ DATA-03 is restored. The `build-history` CLI combines official revisions by stab
 
 DATA-04 is restored. The `review-revision` CLI detected 29 changes across 15 resolved routes when comparing the official March and July PDFs. A second review of the July PDF returned `unchanged`. A malformed candidate produced an error report and preserved the baseline in the regression test. The suite passed 25 tests, and Ruff and the Git diff check passed.
 
+DATA-05 is restored. The CLI published the official March review, published March plus July as the active dataset, and restored the exact March manifest with rollback. The July dataset exposed six verified towns and 15 resolved routes. The suite passed 27 tests, Ruff passed, and the daily review workflow's shell syntax was checked. A scheduled run on GitHub is pending the default-branch release.
+
 ## Next implementation work
 
-Restore DATA-05 and WEB-01 in separate commits, verify them, then begin WEB-02. Public demo hosting and mobile distribution remain release decisions.
+Restore and verify WEB-01 on the feature branch, then begin WEB-02. Public demo hosting and mobile distribution remain release decisions.

@@ -10,3 +10,4 @@ raw/
 *.pdf
 .DS_Store
 data/review/
+data/published/

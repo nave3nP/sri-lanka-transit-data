@@ -1,5 +1,5 @@
 import json
-from datetime import date, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Annotated
 from zoneinfo import ZoneInfo
@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 import typer
 
 from .build import build_current_routes, write_fare_history, write_revision_review
+from .publish import publish_dataset, rollback_dataset
 from .sources.ntc import SOURCE_PAGES, discover_ntc_links
 
 app = typer.Typer(help="Sri Lanka public transport data tools", no_args_is_help=True)
@@ -89,6 +90,34 @@ def review_fare_revision(
     if report["status"] == "invalid_candidate":
         typer.echo(str(report["error"]), err=True)
         raise typer.Exit(code=1)
+
+
+@app.command("publish-dataset")
+def publish_fares(
+    accepted_reviews: Annotated[list[Path], typer.Argument(help="Manually accepted review JSON files")],
+    store: Annotated[Path, typer.Option("--store")] = Path("data/published"),
+) -> None:
+    """Publish accepted reviews as a versioned web and mobile dataset."""
+    try:
+        version = publish_dataset(accepted_reviews, store, now=datetime.now(UTC))
+    except (KeyError, OSError, ValueError) as exc:
+        typer.echo(f"Dataset publish failed: {exc}", err=True)
+        raise typer.Exit(code=1) from exc
+    typer.echo(f"Published {version}: {store / 'current.json'}")
+
+
+@app.command("rollback-dataset")
+def rollback_fares(
+    version: Annotated[str, typer.Argument(help="Previously published dataset version")],
+    store: Annotated[Path, typer.Option("--store")] = Path("data/published"),
+) -> None:
+    """Switch the current pointer to a previously published dataset."""
+    try:
+        rollback_dataset(store, version)
+    except (KeyError, OSError, ValueError) as exc:
+        typer.echo(f"Dataset rollback failed: {exc}", err=True)
+        raise typer.Exit(code=1) from exc
+    typer.echo(f"Activated {version}: {store / 'current.json'}")
 
 
 @app.command()

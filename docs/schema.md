@@ -45,6 +45,26 @@ the baseline or a route count drop of more than 10 percent needs special review.
 Invalid PDFs produce an error report and a nonzero CLI exit without replacing
 the accepted file.
 
+## Published web and mobile contract
+
+`sltransit publish-dataset ACCEPTED_REVIEW [ACCEPTED_REVIEW ...]` writes a
+content-addressed version under `data/published/versions/` and then updates
+`current.json`. Set `--store` to publish to a different directory. Pass review
+reports only after accepting them. Use `sltransit rollback-dataset VERSION`
+with the same store to restore an archived version.
+
+The pointer contains `version` (the dataset SHA-256), `dataset` (its
+store-relative path) and `last_successful_source_check_at` (UTC offset-bearing
+timestamp from the latest included revision's successful check). The dataset
+contains `schema_version` (currently 1), the verified bilingual `places` list
+and the fare history fields above. Its current fares are computed on `as_of`.
+Refresh the publication when a future revision becomes effective.
+
+The daily NTC workflow creates a review artifact. Set the
+`FARE_REVIEW_BASELINE_URL` repository variable to an accessible accepted
+review report to compare against it. Acceptance and publication are separate
+steps.
+
 ## Future extensions
 
 Planned additions include stable normalized place IDs, stop sequences, coordinates, route geometry, schedule/calendar information and GTFS mappings.
