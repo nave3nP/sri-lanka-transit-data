@@ -1,18 +1,34 @@
 from __future__ import annotations
 
+import re
+from collections.abc import Iterable
 from datetime import date
 from decimal import Decimal, InvalidOperation
 from io import BytesIO
-import re
-from typing import Iterable
 
 import pymupdf  # PyMuPDF
 
 from sl_transit_data.models import RouteFareRecord
 from sl_transit_data.normalize import clean_route_number, clean_text
+from sl_transit_data.places import resolve_place_id
 
 _HEADER_WORDS = {"route no.", "route no", "service", "normal service fare", "semi luxury fare", "ac service fare"}
 _ROUTE_RE = re.compile(r"^[0-9]+(?:[-/][0-9]+)*(?:\s+[0-9]+)?$")
+_PDF_EFFECTIVE_DATE_RE = re.compile(
+    r"^\s*(?P<notice>\d{4}\.\d{2}\.\d{2})\s+දින\b"
+    r"|^\s*අන්තර්[^\n]*?(?P<title>\d{4}\.\d{2}\.\d{2})[ \t]*$",
+    re.MULTILINE,
+)
+
+
+def _pdf_effective_date(header: str) -> date | None:
+    for match in _PDF_EFFECTIVE_DATE_RE.finditer(header):
+        value = match.group("notice") or match.group("title")
+        try:
+            return date.fromisoformat(value.replace(".", "-"))
+        except ValueError:
+            continue
+    return None
 
 
 def _fare(value: str | None) -> Decimal | None:
@@ -60,11 +76,18 @@ def parse_fare_table_row(
         return None
     if not origin or not destination:
         return None
+    route_number = clean_route_number(route_number)
+    origin_id = resolve_place_id(origin)
+    destination_id = resolve_place_id(destination)
+    route_id = f"{route_number}:{origin_id}:{destination_id}" if origin_id and destination_id else None
 
     return RouteFareRecord(
-        route_number=clean_route_number(route_number),
-        origin=clean_text(origin),
-        destination=clean_text(destination),
+        route_number=route_number,
+        origin=origin,
+        destination=destination,
+        origin_id=origin_id,
+        destination_id=destination_id,
+        route_id=route_id,
         normal_fare_lkr=_fare(normal),
         semi_luxury_fare_lkr=_fare(semi_luxury),
         luxury_fare_lkr=_fare(luxury),
@@ -91,9 +114,16 @@ def extract_route_fares_pdf(
     records: list[RouteFareRecord] = []
     document = pymupdf.open(stream=BytesIO(pdf_bytes), filetype="pdf")
     try:
+        if effective_from is None and document.page_count:
+            first_page = document[0]
+            header_rect = pymupdf.Rect(0, 0, first_page.rect.width, 100)
+            effective_from = _pdf_effective_date(first_page.get_text(clip=header_rect, sort=True))
         for page in document:
             tables = page.find_tables()
             for table in tables.tables:
+                # Four-column super-luxury tables use a different fare schema.
+                if table.col_count < 6:
+                    continue
                 for raw_row in table.extract():
                     for logical_row in _split_wide_table_row(raw_row):
                         record = parse_fare_table_row(

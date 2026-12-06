@@ -33,6 +33,9 @@ class RouteFareRecord(BaseModel):
     route_number: str = Field(min_length=1)
     origin: str = Field(min_length=1)
     destination: str = Field(min_length=1)
+    origin_id: str | None = None
+    destination_id: str | None = None
+    route_id: str | None = None
     normal_fare_lkr: Decimal | None = Field(default=None, ge=0)
     semi_luxury_fare_lkr: Decimal | None = Field(default=None, ge=0)
     luxury_fare_lkr: Decimal | None = Field(default=None, ge=0)

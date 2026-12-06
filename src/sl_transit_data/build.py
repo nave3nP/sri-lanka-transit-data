@@ -10,6 +10,7 @@ import httpx
 
 from .models import RouteFareRecord
 from .parsers.ntc_fares import extract_route_fares_pdf
+from .places import PLACES
 from .sources.ntc import discover_ntc_links, find_full_route_fare_source
 
 
@@ -44,6 +45,14 @@ def write_route_outputs(records: list[RouteFareRecord], output_dir: Path) -> tup
     with json_path.open("w", encoding="utf-8") as handle:
         json.dump(rows, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
+
+    places = [
+        {"id": place.id, "name_si": place.name_si, "name_en": place.name_en}
+        for place in PLACES
+    ]
+    (output_dir / "places.json").write_text(
+        json.dumps(places, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
 
     return csv_path, json_path
 
