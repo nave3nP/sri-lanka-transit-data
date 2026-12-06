@@ -18,6 +18,20 @@
 
 `RouteSnapshot` remains available for dated NTC statistics annexures. Historical records use a `snapshot_date`, service class and optional aggregate vehicle count and are intentionally kept separate from the current fare-derived route records.
 
+## Fare revision history
+
+`sltransit build-history PDF_URL [PDF_URL ...]` reads whole editions of the same
+official full-route fare table. Use `--as-of YYYY-MM-DD` to select a reference date.
+The default is the current date in Sri Lanka.
+
+The JSON contains `as_of`, `active_revision`, `revisions` and `routes`. Each
+revision records its effective date, source URL and unresolved route count.
+Matched directional routes contain separate `current`, `history` and `upcoming`
+entries. Each entry retains its effective date and source URL, with service-class
+fares as decimal rupee strings or null. The active revision is the latest
+effective table on or before the reference date. A fare missing from that table
+stays unavailable, with earlier values retained in history.
+
 ## Future extensions
 
 Planned additions include stable normalized place IDs, stop sequences, coordinates, route geometry, schedule/calendar information and GTFS mappings.

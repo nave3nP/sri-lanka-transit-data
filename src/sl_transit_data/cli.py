@@ -1,9 +1,12 @@
 import json
+from datetime import date, datetime
 from pathlib import Path
+from typing import Annotated
+from zoneinfo import ZoneInfo
 
 import typer
 
-from .build import build_current_routes
+from .build import build_current_routes, write_fare_history
 from .sources.ntc import SOURCE_PAGES, discover_ntc_links
 
 app = typer.Typer(help="Sri Lanka public transport data tools", no_args_is_help=True)
@@ -37,7 +40,7 @@ def discover(
 
 @app.command("build-routes")
 def build_routes(
-    output: Path = typer.Option(Path("data/current"), "--output", "-o", help="Output directory"),
+    output: Annotated[Path, typer.Option("--output", "-o", help="Output directory")] = Path("data/current"),
 ) -> None:
     """Build current inter-provincial route CSV/JSON from the NTC full-fare PDF."""
     try:
@@ -52,9 +55,27 @@ def build_routes(
     typer.echo(f"JSON: {json_path}")
 
 
+@app.command("build-history")
+def build_history(
+    sources: Annotated[list[str], typer.Argument(help="Official full-route fare PDF URLs")],
+    output: Annotated[Path, typer.Option("--output", "-o")] = Path("data/current/fare-history.json"),
+    as_of: Annotated[str | None, typer.Option("--as-of", help="Reference date (YYYY-MM-DD)")] = None,
+) -> None:
+    """Build fare history from full editions of the same official fare table."""
+    try:
+        reference_date = (
+            date.fromisoformat(as_of) if as_of else datetime.now(ZoneInfo("Asia/Colombo")).date()
+        )
+        write_fare_history(sources, output, as_of=reference_date)
+    except Exception as exc:  # CLI boundary
+        typer.echo(f"Fare history build failed: {exc}", err=True)
+        raise typer.Exit(code=1) from exc
+    typer.echo(f"Fare history: {output}")
+
+
 @app.command()
 def stats(
-    input_path: Path = typer.Option(Path("data/current/routes.json"), "--input", "-i"),
+    input_path: Annotated[Path, typer.Option("--input", "-i")] = Path("data/current/routes.json"),
 ) -> None:
     """Show simple statistics for a generated route dataset."""
     try:

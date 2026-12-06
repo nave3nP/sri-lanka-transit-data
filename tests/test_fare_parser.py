@@ -1,7 +1,7 @@
 from datetime import date
 from decimal import Decimal
 
-from sl_transit_data.parsers.ntc_fares import parse_fare_table_row, _split_wide_table_row
+from sl_transit_data.parsers.ntc_fares import _split_wide_table_row, parse_fare_table_row
 
 SOURCE = "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf"
 

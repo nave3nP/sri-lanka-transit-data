@@ -1,17 +1,43 @@
 from __future__ import annotations
 
 import csv
+import json
 from datetime import date
 from decimal import Decimal
-import json
 from pathlib import Path
 
 import httpx
 
+from .history import build_fare_history
 from .models import RouteFareRecord
 from .parsers.ntc_fares import extract_route_fares_pdf
 from .places import PLACES
 from .sources.ntc import discover_ntc_links, find_full_route_fare_source
+
+FARE_HTTP_HEADERS = {"User-Agent": "sri-lanka-transit-data/0.2 (+public-data research)"}
+
+
+def _download_route_fares(
+    client: httpx.Client, source_url: str, *, effective_from: date | None = None
+) -> list[RouteFareRecord]:
+    response = client.get(source_url)
+    response.raise_for_status()
+    records = extract_route_fares_pdf(
+        response.content, source_url=source_url, effective_from=effective_from
+    )
+    if not records:
+        raise RuntimeError(f"No route rows were extracted from {source_url}")
+    return records
+
+
+def write_fare_history(
+    source_urls: list[str], output: Path, *, as_of: date, timeout: float = 30.0
+) -> None:
+    with httpx.Client(headers=FARE_HTTP_HEADERS, timeout=timeout, follow_redirects=True) as client:
+        publications = [_download_route_fares(client, url) for url in dict.fromkeys(source_urls)]
+    history = build_fare_history(publications, as_of=as_of)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def _json_value(value):
@@ -66,19 +92,8 @@ def build_current_routes(
     source = find_full_route_fare_source(links)
     effective_from = date.fromisoformat(source.effective_from) if source.effective_from else None
 
-    headers = {"User-Agent": "sri-lanka-transit-data/0.2 (+public-data research)"}
-    with httpx.Client(headers=headers, timeout=timeout, follow_redirects=True) as client:
-        response = client.get(source.url)
-        response.raise_for_status()
-        pdf_bytes = response.content
-
-    records = extract_route_fares_pdf(
-        pdf_bytes,
-        source_url=source.url,
-        effective_from=effective_from,
-    )
-    if not records:
-        raise RuntimeError("No route rows were extracted from the NTC full-fare PDF")
+    with httpx.Client(headers=FARE_HTTP_HEADERS, timeout=timeout, follow_redirects=True) as client:
+        records = _download_route_fares(client, source.url, effective_from=effective_from)
 
     csv_path, json_path = write_route_outputs(records, output_dir)
     return records, source.url, csv_path, json_path

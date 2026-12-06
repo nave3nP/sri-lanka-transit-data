@@ -10,6 +10,8 @@ The previous local work included DATA-01 through DATA-05 and WEB-01. It was not 
 
 DATA-01 and the verified-catalogue slice of DATA-02 are restored on this branch. Both official PDFs yielded 433 rows with the expected effective dates. Fifteen routes in each edition resolved to verified town IDs. Colombo–Kandy fares matched the official tables, and importer export produced the bilingual catalogue. The restored suite passed 18 tests.
 
+DATA-03 is restored. The `build-history` CLI combines official revisions by stable route ID and separates current, past and upcoming fares. Unlisted or unresolved routes retain history without carrying their old price forward. The CLI matched 15 routes across the official March and July PDFs. Colombo–Kandy changed from 458.00 to 521.00 LKR for normal service and from 830.00 to 1018.00 LKR for luxury service. The suite passed 21 tests, and Ruff and the Git diff check both passed.
+
 ## Next implementation work
 
-Restore DATA-03 through DATA-05 and WEB-01 in separate commits, verify them, then begin WEB-02. Public demo hosting and mobile distribution remain release decisions.
+Restore DATA-04, DATA-05 and WEB-01 in separate commits, verify them, then begin WEB-02. Public demo hosting and mobile distribution remain release decisions.

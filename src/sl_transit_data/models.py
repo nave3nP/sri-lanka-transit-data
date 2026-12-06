@@ -26,7 +26,6 @@ class RouteSnapshot(BaseModel):
     source_name: str = "National Transport Commission"
     source_url: AnyHttpUrl
 
-
 class RouteFareRecord(BaseModel):
     """Route-level record extracted from an official NTC full-fare publication."""
 
@@ -42,3 +41,10 @@ class RouteFareRecord(BaseModel):
     effective_from: date | None = None
     source_name: str = "National Transport Commission"
     source_url: AnyHttpUrl
+
+    def fares(self) -> dict[str, Decimal | None]:
+        return {
+            ServiceClass.NORMAL.value: self.normal_fare_lkr,
+            ServiceClass.SEMI_LUXURY.value: self.semi_luxury_fare_lkr,
+            ServiceClass.LUXURY.value: self.luxury_fare_lkr,
+        }

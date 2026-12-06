@@ -1,6 +1,6 @@
+import re
 from dataclasses import asdict, dataclass
 from datetime import date
-import re
 from urllib.parse import urljoin, urlparse
 
 import httpx
@@ -21,7 +21,7 @@ _RELEVANT_PAGE_PATHS = {
     "/Bus_info/permit_Summary.php",
     "/Bus_info/ROUTE WISE PERMITS.pdf",
 }
-_DATE_RE = re.compile(r"(?:effect(?:ive)?\s+from|from)\s*[-:]?\s*(\d{4}-\d{2}-\d{2})", re.I)
+_DATE_RE = re.compile(r"(?:effect(?:ive)?\s+from|from)\s*[-:]?\s*(\d{4}-\d{2}-\d{2})", re.IGNORECASE)
 
 
 @dataclass(frozen=True)
@@ -79,13 +79,11 @@ def _is_actionable(url: str) -> bool:
 
     if path in _RELEVANT_PAGE_PATHS:
         return True
-    if lower.endswith(".pdf") and (
+    return lower.endswith(".pdf") and (
         "/bus_fare/" in lower
         or "route%20wise%20permits" in lower
         or "route wise permits" in lower
-    ):
-        return True
-    return False
+    )
 
 
 def discover_ntc_links(timeout: float = 20.0, *, include_navigation: bool = False) -> list[SourceLink]:
