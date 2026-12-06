@@ -32,6 +32,19 @@ fares as decimal rupee strings or null. The active revision is the latest
 effective table on or before the reference date. A fare missing from that table
 stays unavailable, with earlier values retained in history.
 
+## Revision review reports
+
+`sltransit review-revision [PDF_URL] --baseline accepted.json -o candidate.json`
+compares a candidate with an accepted full-fare snapshot. Omit the URL to
+discover the current NTC file and omit the baseline for a first review.
+
+The report records a content fingerprint, source and successful check time,
+counts, resolved route changes and uncertain route comparisons. An identical PDF
+is `unchanged`. A reissue for the same effective date, a candidate older than
+the baseline or a route count drop of more than 10 percent needs special review.
+Invalid PDFs produce an error report and a nonzero CLI exit without replacing
+the accepted file.
+
 ## Future extensions
 
 Planned additions include stable normalized place IDs, stop sequences, coordinates, route geometry, schedule/calendar information and GTFS mappings.

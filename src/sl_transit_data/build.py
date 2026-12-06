@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import csv
 import json
-from datetime import date
+from datetime import UTC, date, datetime
 from decimal import Decimal
 from pathlib import Path
 
@@ -12,6 +12,7 @@ from .history import build_fare_history
 from .models import RouteFareRecord
 from .parsers.ntc_fares import extract_route_fares_pdf
 from .places import PLACES
+from .review import FareSnapshot, read_fare_snapshot, review_revision
 from .sources.ntc import discover_ntc_links, find_full_route_fare_source
 
 FARE_HTTP_HEADERS = {"User-Agent": "sri-lanka-transit-data/0.2 (+public-data research)"}
@@ -38,6 +39,43 @@ def write_fare_history(
     history = build_fare_history(publications, as_of=as_of)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def write_revision_review(
+    source_url: str | None, baseline_path: Path | None, output: Path, *, timeout: float = 30.0
+) -> dict[str, object]:
+    baseline = None
+    if baseline_path is not None:
+        if baseline_path.resolve() == output.resolve():
+            raise ValueError("Choose a review output path different from the baseline")
+        accepted = json.loads(baseline_path.read_text(encoding="utf-8"))
+        baseline = FareSnapshot.model_validate(accepted["snapshot"])
+
+    try:
+        effective_from = None
+        if source_url is None:
+            source = find_full_route_fare_source(discover_ntc_links(timeout=timeout))
+            source_url = source.url
+            if source.effective_from:
+                effective_from = date.fromisoformat(source.effective_from)
+        with httpx.Client(headers=FARE_HTTP_HEADERS, timeout=timeout, follow_redirects=True) as client:
+            response = client.get(source_url)
+            response.raise_for_status()
+        candidate = read_fare_snapshot(
+            response.content, source_url, effective_from=effective_from
+        )
+        report = review_revision(candidate, baseline)
+        report["checked_at"] = datetime.now(UTC).isoformat()
+    except (httpx.HTTPError, LookupError, RuntimeError, ValueError) as exc:
+        report = {
+            "status": "invalid_candidate",
+            "source_url": source_url,
+            "baseline_sha256": baseline.sha256 if baseline else None,
+            "error": str(exc),
+        }
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return report
 
 
 def _json_value(value):

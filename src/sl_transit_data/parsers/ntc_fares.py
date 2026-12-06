@@ -140,5 +140,9 @@ def extract_route_fares_pdf(
     unique: dict[tuple[str, str, str], RouteFareRecord] = {}
     for record in records:
         key = (record.route_number, record.origin.casefold(), record.destination.casefold())
+        if key in unique and unique[key].fares() != record.fares():
+            raise ValueError(
+                f"Conflicting fares for {record.route_number}: {record.origin} → {record.destination}"
+            )
         unique[key] = record
     return list(unique.values())

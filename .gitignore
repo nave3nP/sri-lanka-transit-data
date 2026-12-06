@@ -9,3 +9,4 @@ build/
 raw/
 *.pdf
 .DS_Store
+data/review/

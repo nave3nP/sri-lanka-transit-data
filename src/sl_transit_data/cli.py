@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 
 import typer
 
-from .build import build_current_routes, write_fare_history
+from .build import build_current_routes, write_fare_history, write_revision_review
 from .sources.ntc import SOURCE_PAGES, discover_ntc_links
 
 app = typer.Typer(help="Sri Lanka public transport data tools", no_args_is_help=True)
@@ -71,6 +71,24 @@ def build_history(
         typer.echo(f"Fare history build failed: {exc}", err=True)
         raise typer.Exit(code=1) from exc
     typer.echo(f"Fare history: {output}")
+
+
+@app.command("review-revision")
+def review_fare_revision(
+    source: Annotated[str | None, typer.Argument(help="Official PDF URL; defaults to NTC discovery")] = None,
+    baseline: Annotated[Path | None, typer.Option("--baseline", help="Accepted review JSON")] = None,
+    output: Annotated[Path, typer.Option("--output", "-o")] = Path("data/review/revision.json"),
+) -> None:
+    """Review an official fare PDF and report changes for manual acceptance."""
+    try:
+        report = write_revision_review(source, baseline, output)
+    except (KeyError, OSError, ValueError) as exc:
+        typer.echo(f"Revision review failed: {exc}", err=True)
+        raise typer.Exit(code=1) from exc
+    typer.echo(f"Revision review ({report['status']}): {output}")
+    if report["status"] == "invalid_candidate":
+        typer.echo(str(report["error"]), err=True)
+        raise typer.Exit(code=1)
 
 
 @app.command()
