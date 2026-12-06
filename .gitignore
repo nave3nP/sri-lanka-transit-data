@@ -11,3 +11,7 @@ raw/
 .DS_Store
 data/review/
 data/published/
+web/.next/
+web/node_modules/
+web/next-env.d.ts
+web/*.tsbuildinfo

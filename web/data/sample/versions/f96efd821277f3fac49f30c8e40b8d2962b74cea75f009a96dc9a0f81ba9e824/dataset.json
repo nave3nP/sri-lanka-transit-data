@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "places": [
+    {
+      "id": "colombo",
+      "name_si": "කොළඹ",
+      "name_en": "Colombo"
+    },
+    {
+      "id": "kandy",
+      "name_si": "මහනුවර",
+      "name_en": "Kandy"
+    },
+    {
+      "id": "kegalle",
+      "name_si": "කෑගල්ල",
+      "name_en": "Kegalle"
+    },
+    {
+      "id": "negombo",
+      "name_si": "මීගමුව",
+      "name_en": "Negombo"
+    },
+    {
+      "id": "kataragama",
+      "name_si": "කතරගම",
+      "name_en": "Kataragama"
+    },
+    {
+      "id": "jaffna",
+      "name_si": "යාපනය",
+      "name_en": "Jaffna"
+    }
+  ],
+  "as_of": "2026-12-06",
+  "active_revision": "2026-07-06",
+  "revisions": [
+    {
+      "effective_from": "2026-03-24",
+      "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+      "unresolved_route_count": 418
+    },
+    {
+      "effective_from": "2026-07-06",
+      "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+      "unresolved_route_count": 418
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "1-1/245:negombo:kegalle",
+      "route_number": "1-1/245",
+      "origin_id": "negombo",
+      "destination_id": "kegalle",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "338.00",
+          "semi_luxury": null,
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "338.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "301.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "1-1:colombo:kegalle",
+      "route_number": "1-1",
+      "origin_id": "colombo",
+      "destination_id": "kegalle",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "361.00",
+          "semi_luxury": null,
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "361.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "322.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "1/245:negombo:kandy",
+      "route_number": "1/245",
+      "origin_id": "negombo",
+      "destination_id": "kandy",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "513.00",
+          "semi_luxury": null,
+          "luxury": "1002.00"
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "513.00",
+            "semi_luxury": null,
+            "luxury": "1002.00"
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "452.00",
+            "semi_luxury": null,
+            "luxury": "820.00"
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "10:kataragama:kandy",
+      "route_number": "10",
+      "origin_id": "kataragama",
+      "destination_id": "kandy",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1197.00",
+          "semi_luxury": "1796.00",
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1197.00",
+            "semi_luxury": "1796.00",
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "995.00",
+            "semi_luxury": "1358.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "15/87:colombo:jaffna",
+      "route_number": "15/87",
+      "origin_id": "colombo",
+      "destination_id": "jaffna",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1733.00",
+          "semi_luxury": "2600.00",
+          "luxury": "3320.00"
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1733.00",
+            "semi_luxury": "2600.00",
+            "luxury": "3320.00"
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1442.00",
+            "semi_luxury": "1967.00",
+            "luxury": "2620.00"
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "1:colombo:kandy",
+      "route_number": "1",
+      "origin_id": "colombo",
+      "destination_id": "kandy",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "521.00",
+          "semi_luxury": null,
+          "luxury": "1018.00"
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "521.00",
+            "semi_luxury": null,
+            "luxury": "1018.00"
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "458.00",
+            "semi_luxury": null,
+            "luxury": "830.00"
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "270/228/3:negombo:kataragama",
+      "route_number": "270/228/3",
+      "origin_id": "negombo",
+      "destination_id": "kataragama",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1317.00",
+          "semi_luxury": null,
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1317.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1098.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "32:colombo:kataragama",
+      "route_number": "32",
+      "origin_id": "colombo",
+      "destination_id": "kataragama",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1245.00",
+          "semi_luxury": "1868.00",
+          "luxury": "2387.00"
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1245.00",
+            "semi_luxury": "1868.00",
+            "luxury": "2387.00"
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1036.00",
+            "semi_luxury": "1413.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "3:colombo:kataragama",
+      "route_number": "3",
+      "origin_id": "colombo",
+      "destination_id": "kataragama",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1165.00",
+          "semi_luxury": "1748.00",
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1165.00",
+            "semi_luxury": "1748.00",
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "970.00",
+            "semi_luxury": "1323.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "43/87:kandy:jaffna",
+      "route_number": "43/87",
+      "origin_id": "kandy",
+      "destination_id": "jaffna",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1399.00",
+          "semi_luxury": "2099.00",
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1399.00",
+            "semi_luxury": "2099.00",
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1164.00",
+            "semi_luxury": "1587.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "57/87:colombo:jaffna",
+      "route_number": "57/87",
+      "origin_id": "colombo",
+      "destination_id": "jaffna",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1733.00",
+          "semi_luxury": "2600.00",
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1733.00",
+            "semi_luxury": "2600.00",
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1442.00",
+            "semi_luxury": "1967.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "662:kandy:kegalle",
+      "route_number": "662",
+      "origin_id": "kandy",
+      "destination_id": "kegalle",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "207.00",
+          "semi_luxury": null,
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "207.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "184.00",
+            "semi_luxury": null,
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "68/218:kataragama:jaffna",
+      "route_number": "68/218",
+      "origin_id": "kataragama",
+      "destination_id": "jaffna",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "2248.00",
+          "semi_luxury": "3372.00",
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "2248.00",
+            "semi_luxury": "3372.00",
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1874.00",
+            "semi_luxury": "2556.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "68/580:kataragama:jaffna",
+      "route_number": "68/580",
+      "origin_id": "kataragama",
+      "destination_id": "jaffna",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "2125.00",
+          "semi_luxury": "3188.00",
+          "luxury": null
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "2125.00",
+            "semi_luxury": "3188.00",
+            "luxury": null
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1772.00",
+            "semi_luxury": "2417.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    },
+    {
+      "route_id": "87:colombo:jaffna",
+      "route_number": "87",
+      "origin_id": "colombo",
+      "destination_id": "jaffna",
+      "current_status": "listed",
+      "current": {
+        "effective_from": "2026-07-06",
+        "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+        "fares": {
+          "normal": "1701.00",
+          "semi_luxury": "2552.00",
+          "luxury": "3256.00"
+        }
+      },
+      "history": [
+        {
+          "effective_from": "2026-07-06",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/July/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1701.00",
+            "semi_luxury": "2552.00",
+            "luxury": "3256.00"
+          }
+        },
+        {
+          "effective_from": "2026-03-24",
+          "source_url": "https://www.ntc.gov.lk/bus_fare/2026/March/Inter%20Provincial%20Full%20Bus%20Fare.pdf",
+          "fares": {
+            "normal": "1415.00",
+            "semi_luxury": "1929.00",
+            "luxury": null
+          }
+        }
+      ],
+      "upcoming": []
+    }
+  ]
+}

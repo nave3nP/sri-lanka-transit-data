@@ -81,6 +81,27 @@ Then inspect the generated dataset:
 sltransit stats
 ```
 
+## Web fare explorer
+
+From the repository root, use Node.js 20.9 or newer and run:
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+Open `http://localhost:3000` to search by Sinhala or English town names,
+compare fares by service class and open a route's revision history. For
+example, search from Kataragama to Jaffna for two routes to compare.
+
+The bundled sample contains six towns and 15 verified routes from the March
+and July 2026 NTC tables. Set `FARE_DATA_DIR` to the absolute path of a
+published store containing `current.json` and `versions/` to load a different
+snapshot. See the [published dataset contract](docs/schema.md#published-web-and-mobile-contract).
+
+Run `npm run typecheck`, `npm run lint` and `npm run build` from `web/`.
+
 ## Route record
 
 Example shape:

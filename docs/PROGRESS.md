@@ -16,6 +16,12 @@ DATA-04 is restored. The `review-revision` CLI detected 29 changes across 15 res
 
 DATA-05 is restored. The CLI published the official March review, published March plus July as the active dataset, and restored the exact March manifest with rollback. The July dataset exposed six verified towns and 15 resolved routes. The suite passed 27 tests, Ruff passed, and the daily review workflow's shell syntax was checked. A scheduled run on GitHub is pending the default-branch release.
 
+## Web implementation
+
+WEB-01 through WEB-05 and ROUTE-01/02 are implemented in the standalone Next.js app under `web/`. It reads and validates the versioned dataset, supports bilingual town search and journey links, compares fares within a service class, and links each past or current fare to its source. The bundled sample includes six towns and 15 routes.
+
+Production build, TypeScript and Oxlint passed. Chromium verified desktop and phone layouts, keyboard and touch town selection, direction swap, search URLs, price ordering, missing and filtered-out routes, encoded route numbers, fare history, and malformed dataset feedback. Python tests remain at 27 passing.
+
 ## Next implementation work
 
-Restore and verify WEB-01 on the feature branch, then begin WEB-02. Public demo hosting and mobile distribution remain release decisions.
+Public demo hosting is the next release decision. Expand the verified catalogue separately before claiming broader coverage. Mobile distribution follows the web milestone.
